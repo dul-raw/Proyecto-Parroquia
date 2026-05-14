@@ -1,0 +1,186 @@
+:root{
+    --baseline: 96px;
+    --gap-general: 16px; /*gutter(???*/
+    --margin-general: 19px;
+
+    /*Escala typografica*/ /*Ratio: 1.5*/ /*Editorial, Revistas*/
+    --step--1: 0.6rem;  /*10px*/ /*Small*/
+    --step-0: 1rem;     /*16px*/ /*Body*/
+    --step-1: 1.5rem;   /*24px*/ /*H3*/
+    --step-2: 2.25rem;  /*36px*/ /*H2 Subtitulos*/
+    --step-3: 5.0625rem; /*81px*/ /*H1 Título*/
+
+    /*Paleta de colores*/
+    --azul-oscuro: #171A4A;
+    --azul-claro: #2F2C79;
+    --beige: #FBECE3;
+    --amarillo: #FFCC50;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth; /*me da miedo quitar sea lo que sea esto*/
+}
+
+
+/*Barra de navegación, ¿dónde está? ¿cómo se ve?*/
+.barra {
+    background: var(--azul-oscuro);
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.lista-barra {
+    display: flex;
+    list-style: none;
+    height: 80px;
+    align-items: center;
+}
+
+.logo {
+    margin-left: 115px; 
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.botones-derecha {
+    margin-right: 115px;
+}
+
+.barra a {
+    font-family: "Inter", sans-serif;
+    color: var(--amarillo);
+    text-decoration: none;
+    font-size: var(--step-0);
+    font-weight: 600;
+    margin-left: 40px;
+}
+
+
+/*Lo demás (Grid)*/
+.base-secciones {
+    width: 100%;
+    background: var(--beige);
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: var(--baseline);
+    gap: var(--gap-general);
+}
+
+#seccion-1 .textos-intro {
+    margin-top:50px;
+    grid-column: 2 / span 10; 
+    grid-row: 2 / span 4;
+    text-align: center;
+}
+
+#seccion-1 h1 {
+    font-family: "Rosarivo", serif;
+    font-size: var(--step-3);
+    color: var(--azul-oscuro);
+    font-weight: 400;
+    margin-bottom: 24px;
+}
+
+#seccion-1 p {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-0);
+    color: var(--azul-oscuro);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.banner-morado {
+    background: var(--azul-claro);
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: var(--baseline);
+    gap: var(--gap-general);
+}
+
+.banner-morado .contenido-banner {
+    grid-column: 2 / span 10;
+    grid-row: 1 / span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-morado p {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-1);
+    color: var(--beige);
+    text-align: center;
+    line-height: 1.4;
+}
+
+#seccion-3 .col-1 { 
+    grid-column: 2 / span 3; 
+    grid-row: 1 / span 2; 
+}
+
+#seccion-3 .col-2 { 
+    grid-column: 5 / span 4; 
+    grid-row: 1 / span 2; 
+}
+
+#seccion-3 .col-3 { 
+    grid-column: 9 / span 3; 
+    grid-row: 1 / span 2; 
+}
+
+.columna-fecha {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.columna-fecha h3 {
+    font-family: "Rosarivo", serif;
+    font-size: var(--step-1);
+    color: var(--azul-oscuro);
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+#seccion-3 .bloque-direccion {
+    grid-column: 2 / span 10; 
+    grid-row: 2 / span 2;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.alerta-direccion {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-0);
+    color: var(--azul-oscuro);
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.calle-direccion {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-0);
+    color: var(--azul-oscuro);
+    opacity: 0.8;
+}

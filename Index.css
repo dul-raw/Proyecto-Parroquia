@@ -1,0 +1,203 @@
+:root{
+    --baseline: 96px;
+    --gap-general: 16px;
+    --margin-general: 19px;
+
+    --step--1: 0.6rem;
+    --step-0: 1rem;
+    --step-1: 1.5rem;
+    --step-2: 2.25rem;
+    --step-3: 5.0625rem;
+
+    --azul-oscuro: #171A4A;
+    --azul-claro: #2F2C79;
+    --beige: #FBECE3;
+    --amarillo: #FFCC50;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.barra {
+    background: var(--azul-oscuro);
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.lista-barra {
+    display: flex;
+    list-style: none;
+    height: 80px;
+    align-items: center;
+}
+
+.logo {
+    margin-left: 115px; 
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.botones-derecha {
+    margin-right: 115px;
+}
+
+.barra a {
+    font-family: "Inter", sans-serif;
+    color: var(--amarillo);
+    text-decoration: none;
+    font-size: var(--step-0);
+    font-weight: 600;
+    margin-left: 40px;
+}
+
+.base-secciones {
+    width: 100%;
+    background: var(--beige);
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: var(--baseline);
+    gap: var(--gap-general);
+}
+
+#bienvenida {
+    padding-top: 40px;
+}
+
+#bienvenida .texto-bienvenida {
+    grid-column: 2 / span 10;
+    grid-row: 2 / span 3;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#bienvenida h1 {
+    font-family: "Rosarivo", serif;
+    font-size: var(--step-3);
+    color: var(--azul-oscuro);
+    font-weight: 400;
+    margin-bottom: 24px;
+}
+
+#bienvenida p {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-1);
+    color: var(--azul-oscuro);
+    line-height: 1.6;
+}
+
+#accesos {
+    padding-bottom: 60px;
+}
+
+.tarjeta-acceso {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border: 1px solid rgba(23, 26, 74, 0.15);
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.acceso-izquierda {
+    grid-column: 2 / span 5;
+    grid-row: 1 / span 3;
+}
+
+.acceso-derecha {
+    grid-column: 7 / span 5;
+    grid-row: 1 / span 3;
+}
+
+.tarjeta-acceso h2 {
+    font-family: "Rosarivo", serif;
+    font-size: var(--step-2);
+    color: var(--azul-oscuro);
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.tarjeta-acceso p {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-0);
+    color: var(--azul-oscuro);
+    line-height: 1.5;
+    margin-bottom: auto;
+}
+
+.boton-enlace {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-0);
+    color: var(--azul-oscuro);
+    font-weight: 600;
+    text-decoration: none;
+    align-self: flex-start;
+    border-bottom: 2px solid var(--azul-oscuro);
+    padding-bottom: 4px;
+    margin-top: 24px;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.boton-enlace:hover {
+    color: var(--azul-claro);
+    border-color: var(--azul-claro);
+}
+
+.banner-morado {
+    background: var(--azul-claro);
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: var(--baseline);
+    gap: var(--gap-general);
+}
+
+.banner-morado .contenido-banner {
+    grid-column: 2 / span 10;
+    grid-row: 1 / span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-morado p {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step-1);
+    color: var(--beige);
+    text-align: center;
+    line-height: 1.5;
+}
+
+#aviso .ojito {
+    grid-column: 2 / span 10;
+    grid-row: 1 / span 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#aviso p {
+    font-family: "Inter", sans-serif;
+    font-size: var(--step--1);
+    color: var(--azul-oscuro);
+    text-align: center;
+    line-height: 1.4;
+}
